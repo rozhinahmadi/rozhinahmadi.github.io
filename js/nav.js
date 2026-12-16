@@ -18,6 +18,7 @@
   }
 
   var items = [
+    ["/portfolio.html", "Portfolio"],
     ["#work", "Work"],
     ["#publications", "Publications"],
     ["#teaching", "Teaching"],
@@ -27,7 +28,10 @@
   ];
 
   var links = items.map(function (item) {
-    return '<li><a href="' + href(item[0]) + '">' + item[1] + "</a></li>";
+    var isPage = item[0].charAt(0) === "/";
+    var url = isPage ? root + item[0].slice(1) : href(item[0]);
+    var current = isPage && path.slice(-item[0].length) === item[0] ? ' aria-current="page"' : "";
+    return '<li><a href="' + url + '"' + current + ">" + item[1] + "</a></li>";
   }).join("");
 
   document.write(

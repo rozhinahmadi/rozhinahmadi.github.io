@@ -23,6 +23,8 @@ After this pull request is merged to `main`, turn on GitHub Pages if it is not a
 | File | What it is |
 | --- | --- |
 | `index.html` | The home page, in this order: hero, impact numbers, what I do, projects, publications, teaching, experience, skills, education and awards, leadership, about, resume, contact |
+| `portfolio.html` | Image portfolio, sorted into Building energy, Air quality and Life cycle assessment, with filters and an image viewer (`js/gallery.js`). The home-page banner links here |
+| `assets/img/portfolio/` | Web versions of the figures: `name-800` and `name-1600`, each as `.webp` and `.jpg`, under 300 KB |
 | `case-studies/vancouver-university-campus.html` | Campus building: HVAC and envelope ranking |
 | `case-studies/future-climate-resilience.html` | Future-climate study: 2040s to 2060s HVAC runs for that same building |
 | `case-studies/oil-tank-pool-fire.html` | Oil tank pool fire: AERMOD exposure and evacuation zone |
@@ -97,8 +99,18 @@ The hero photo is `assets/img/profile.jpg` (600×800, a 3:4 crop). The tag is in
 - Plain language, no em dashes, Canadian spelling (modelling, neighbourhood), except inside paper titles.
 - No references on the site.
 
+## Adding images
+
+Rozhin uploads originals to `assets/AERMOD Assets/`, `assets/ATHENA/` and `assets/building Assets/`. The pages never link to those large files. For each image you want to show, make an 800 px and a 1600 px version in `assets/img/portfolio/` as WebP and JPEG (under 300 KB each), then add a `<figure class="gallery-item">` to the right group in `portfolio.html`. Every image must pass the confidentiality checklist in the handoff first.
+
+Held back on purpose:
+- `assets/building Assets/M3_IES_model_with_context.png` shows the campus building in its street context, which could identify the partner's building.
+- `assets/AERMOD Assets/Dispersion modeling of particulate matter ... Arctic area of Canada2.jpg` looks like a graphic from someone else's published paper.
+
+Both originals are still in this public repository, so anyone can open them on GitHub. Delete them if they should not be public.
+
 ## Waiting on Rozhin
 
-The handoff also asks for an image-led redesign: model renders, zoning views, ApacheHVAC screenshots, result charts, AERMOD contour maps, Athena screenshots, event photos, a Gallery page and per-page Open Graph images. None of those assets exist yet. They go in the Google Drive folder "Rozhin Website Assets". Every image has to pass the confidentiality checklist in the handoff before it goes live.
+Still wanted: photos (headshot, CSME 2026 talk, SEEGRAD, GSA), Athena input and EPD screenshots, sample lab manual pages (with the instructor's OK), short screen recordings, future-climate charts, and raw numbers if charts should be redrawn in the site style.
 
 Open items: final title; a shorter LinkedIn URL; whether the part-time math teacher role (2016 to 2024) goes back on the site (removed for now because it is on neither resume); the future-climate horizon (2060s or 2080s); journal names for the three manuscripts; the Big Brothers role title and start date.
