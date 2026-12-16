@@ -43,6 +43,7 @@
       if (section.getBoundingClientRect().top < 140) current = section;
     });
     links.forEach(function (link) {
+      if (link.getAttribute("aria-current") === "page") return;
       var href = link.getAttribute("href") || "";
       var match = current && (href === "#" + current.id || href.endsWith("#" + current.id));
       if (match) link.setAttribute("aria-current", "true");
