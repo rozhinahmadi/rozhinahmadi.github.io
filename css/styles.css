@@ -818,6 +818,213 @@ code {
   color: var(--ink-soft);
 }
 
+/* Impact strip under the hero */
+.impact {
+  background: var(--forest-deep);
+  color: var(--cream);
+  border-top: 1px solid rgba(244, 241, 234, 0.1);
+}
+
+.impact-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+  padding-block: 1.4rem;
+}
+
+.impact-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.impact-list strong {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.1;
+  color: var(--cream);
+}
+
+.impact-list span {
+  font-size: 0.92rem;
+  color: var(--cream-dim);
+}
+
+.section-tight {
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+}
+
+/* What I do */
+.tile-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.tile {
+  padding: 1.15rem 1.2rem 1.25rem;
+  background: var(--sage);
+  border: 1px solid var(--line);
+}
+
+.tile h3 {
+  margin: 0.35rem 0 0.5rem;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 1.3rem;
+}
+
+/* Publications */
+.pubs {
+  border-top: 1px solid var(--line);
+}
+
+.pubs li {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.pub-title {
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.badge {
+  display: inline-block;
+  margin-right: 0.4rem;
+  padding: 0.1rem 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--ph-bg);
+  color: var(--ph-ink);
+  border-radius: 2px;
+  vertical-align: 0.1em;
+}
+
+.badge-done {
+  background: var(--sage);
+  color: var(--teal-deep);
+}
+
+.points.wide {
+  max-width: 48rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Skills */
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+}
+
+.skill-groups h3 {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.skill-wide {
+  grid-column: 1 / -1;
+}
+
+/* Resume downloads */
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+  max-width: 48rem;
+}
+
+.resume-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.15rem 1.2rem 1.25rem;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--teal);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.resume-card strong {
+  font-size: 1.15rem;
+  color: var(--teal-deep);
+}
+
+.resume-card:hover strong {
+  text-decoration: underline;
+}
+
+.resume-card span:last-child {
+  color: var(--ink-soft);
+}
+
+/* Footer links */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+}
+
+.site-footer a {
+  color: var(--cream);
+}
+
+.site-footer a:hover {
+  color: #fff;
+}
+
+/* Project pages */
+.glance {
+  width: 100%;
+  max-width: 48rem;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+
+.glance th,
+.glance td {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.glance th {
+  width: 10rem;
+  padding-right: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal-deep);
+}
+
+.study h2 {
+  font-size: clamp(1.45rem, 2.5vw, 1.8rem);
+  margin: 2rem 0 0.6rem;
+}
+
+.study p,
+.study ol,
+.study ul {
+  max-width: 44rem;
+}
+
+.study ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+
+.study ol li + li {
+  margin-top: 0.45rem;
+}
+
 @media (max-width: 980px) {
   .nav-toggle {
     display: inline-flex;
@@ -855,7 +1062,10 @@ code {
 @media (max-width: 800px) {
   .hero-grid,
   .card-grid,
-  .figure-grid {
+  .figure-grid,
+  .tile-grid,
+  .skill-groups,
+  .resume-grid {
     grid-template-columns: 1fr;
   }
 
@@ -869,6 +1079,23 @@ code {
   .contact-list li {
     grid-template-columns: 1fr;
     gap: 0.2rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .impact-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .glance th,
+  .glance td {
+    display: block;
+    width: auto;
+  }
+
+  .glance td {
+    border-top: 0;
+    padding-top: 0.1rem;
   }
 }
 
@@ -910,7 +1137,8 @@ code {
   .site-footer,
   .page-hero,
   .tools,
-  .about {
+  .about,
+  .impact {
     background: #fff;
     color: #000;
   }

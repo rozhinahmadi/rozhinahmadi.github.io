@@ -1,7 +1,7 @@
 /* Single source for the site navigation.
    Loaded as a parser-blocking classic script (no async, no defer)
    so document.write inserts the bar before the page paints.
-   Edit links here only — do not copy this markup into HTML files. */
+   Edit links here only. Do not copy this markup into HTML files. */
 (function () {
   if (document.readyState !== "loading") {
     console.error("nav.js must run during parsing. Remove async or defer.");
@@ -19,12 +19,11 @@
 
   var items = [
     ["#work", "Work"],
-    ["#tools", "Tools"],
+    ["#publications", "Publications"],
+    ["#teaching", "Teaching"],
     ["#experience", "Experience"],
-    ["#education", "Education"],
-    ["#presentations", "Presentations"],
     ["#about", "About"],
-    ["#contact", "Contact"]
+    ["#resume", "Resume"]
   ];
 
   var links = items.map(function (item) {

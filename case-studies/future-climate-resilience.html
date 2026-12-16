@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Future-climate resilience analysis — Rozhin Ahmadi</title>
-  <meta name="description" content="Each HVAC system on a Vancouver university campus building, simulated with PCIC morphed CMIP6 (SSP1-2.6) weather files for the 2040s, 2050s and 2060s.">
+  <title>Future-climate study | Rozhin Ahmadi</title>
+  <meta name="description" content="The same 25 HVAC systems on a Vancouver university campus building, retested in IES VE with 2040s, 2050s and 2060s climate files.">
   <meta name="author" content="Rozhin Ahmadi">
   <meta name="theme-color" content="#102824">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://rozhinahmadi.github.io/case-studies/future-climate-resilience.html">
-  <meta property="og:title" content="Future-climate resilience analysis — Rozhin Ahmadi">
-  <meta property="og:description" content="HVAC systems for a Vancouver university campus building, simulated with PCIC morphed CMIP6 (SSP1-2.6) weather files for the 2040s, 2050s and 2060s.">
+  <meta property="og:title" content="Future-climate study | Rozhin Ahmadi">
+  <meta property="og:description" content="The same 25 HVAC systems on a Vancouver university campus building, retested in IES VE with 2040s, 2050s and 2060s climate files.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://rozhinahmadi.github.io/case-studies/future-climate-resilience.html">
   <meta property="og:image" content="https://rozhinahmadi.github.io/assets/img/og-image.png">
   <meta property="og:locale" content="en_CA">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Future-climate resilience analysis — Rozhin Ahmadi">
-  <meta name="twitter:description" content="HVAC systems for a Vancouver university campus building, simulated with PCIC morphed CMIP6 (SSP1-2.6) weather files for the 2040s, 2050s and 2060s.">
+  <meta name="twitter:title" content="Future-climate study | Rozhin Ahmadi">
+  <meta name="twitter:description" content="The same 25 HVAC systems on a Vancouver university campus building, retested in IES VE with 2040s, 2050s and 2060s climate files.">
   <meta name="twitter:image" content="https://rozhinahmadi.github.io/assets/img/og-image.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -29,32 +29,44 @@
   <main id="main" tabindex="-1">
     <header class="page-hero">
       <div class="wrap">
-        <p class="eyebrow"><a href="/#work">Work</a></p>
-        <h1>Future-climate resilience analysis</h1>
-        <p>The same Vancouver university campus building, run with PCIC morphed CMIP6 (SSP1-2.6) weather files for the 2040s, 2050s and 2060s.</p>
+        <p class="eyebrow">Future climate · HVAC</p>
+        <h1>Future-climate study</h1>
+        <p>The 25 HVAC systems from the campus model, retested with 2040s to 2060s climate files to find the low-carbon systems that stay efficient and affordable as the BC climate warms.</p>
       </div>
     </header>
-    <article class="section">
+    <article class="section study">
       <div class="wrap">
-        <p class="back"><a href="/#work">All case studies</a> · <a href="/case-studies/vancouver-university-campus.html">Campus energy model</a></p>
-        <dl class="facts">
-          <div>
-            <dt>Project</dt>
-            <dd>Future-climate resilience analysis</dd>
-          </div>
-          <div>
-            <dt>Building</dt>
-            <dd>The same Vancouver university campus building. <a href="/case-studies/vancouver-university-campus.html">Whole-building energy model</a>.</dd>
-          </div>
-          <div>
-            <dt>Tool</dt>
-            <dd>IES VE</dd>
-          </div>
-          <div>
-            <dt>What was tested</dt>
-            <dd>For the same building, I simulated each HVAC system with PCIC morphed CMIP6 (SSP1-2.6) weather files for the 2040s, 2050s and 2060s to show how performance and operating cost change as the climate shifts, so systems can be compared over the building's life.</dd>
-          </div>
-        </dl>
+        <p class="back"><a href="/#work">All projects</a></p>
+        <table class="glance">
+          <caption class="sr-only">At a glance</caption>
+          <tbody>
+            <tr><th scope="row">Client type</th><td>An industry partner (a Vancouver post-secondary institution), through a Mitacs-funded research project</td></tr>
+            <tr><th scope="row">Building type</th><td>The same highly glazed Vancouver university campus building. <a href="/case-studies/vancouver-university-campus.html">Campus model</a></td></tr>
+            <tr><th scope="row">Size</th><td>12,600 m²</td></tr>
+            <tr><th scope="row">Tools</th><td>IES VE (ApacheSim, ApacheHVAC)</td></tr>
+            <tr><th scope="row">Weather</th><td>PCIC morphed CMIP6 (SSP1-2.6) weather files for the 2040s, 2050s and 2060s</td></tr>
+            <tr><th scope="row">My role</th><td>Graduate Researcher, Building Energy and Air Quality, CREATE Lab, Simon Fraser University (Jan 2025 to present)</td></tr>
+          </tbody>
+        </table>
+        <h2>The question</h2>
+        <p>A building chosen today will run for decades in a warmer climate. Which HVAC systems keep their energy, carbon and cost advantages as heating demand falls and cooling demand grows?</p>
+        <h2>Approach</h2>
+        <ol>
+          <li><strong>Baseline.</strong> Started from the whole-building IES VE model and the 25 ApacheHVAC systems of the <a href="/case-studies/vancouver-university-campus.html">campus study</a>.</li>
+          <li><strong>Weather files.</strong> Ran each system with morphed future weather files for the 2040s, 2050s and 2060s.</li>
+          <li><strong>Comparison.</strong> Tracked how each system's performance and operating cost change from decade to decade, so systems can be compared over the building's life.</li>
+        </ol>
+        <h2>What it means</h2>
+        <p>The study identifies the low-carbon systems that stay efficient and affordable as the BC climate warms, so a design team can pick a system for the building's whole life rather than for today's weather only.</p>
+        <h2>Tools and skills</h2>
+        <ul class="tags">
+          <li>IES VE</li><li>ApacheHVAC</li><li>Future-climate weather files</li><li>TEDI, TEUI, CEDI, GHGI</li><li>Low-carbon HVAC comparison</li>
+        </ul>
+        <h2>Related</h2>
+        <ul class="points">
+          <li>Cooling grows but energy use barely moves: an HP fan-coil system under CMIP6 SSP scenarios to the 2080s. <span class="badge">To be published</span></li>
+          <li><a href="/case-studies/vancouver-university-campus.html">Campus building: HVAC and envelope ranking</a></li>
+        </ul>
       </div>
     </article>
   </main>
